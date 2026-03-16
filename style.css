@@ -1,0 +1,160 @@
+*{
+    margin: 0%;
+}
+header{
+    color: darkgrey;
+    background-color: brown;
+    padding: 5px;
+    position:sticky;
+    top:0;
+    display:flex;
+}
+li{
+    padding: 5px;
+}
+image{
+    justify-content: center;
+    width: 10px;
+}
+section{
+    justify-content: center;
+}
+.desc{
+   border:#fff solid 2px;
+   background-color:beige;
+   width: 100%;
+   background-position: center;
+}
+h1{
+    text-align: center;
+    color:brown;
+    padding: 40px;
+}
+h2{
+    color: burlywood ;
+}
+p{
+    padding: 20px;
+    gap: 10px;
+}
+.galerie{
+    border: #fff solid 2px;
+    background-color: beige;
+    box-shadow: 0 10px 25px;
+}
+.galerie img{
+    height: 180px;
+    padding: 60px;
+    filter:brightness(100%);
+    cursor:pointer;
+    transition:filter 0.5s;
+}
+.galerie img:hover{
+    filter:brightness(50%);
+}
+.logo img{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    border: 1px solid brown;
+}
+.logo{
+    padding-left: 600px;
+}
+.galerie p{
+    text-align: center;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    padding-left: 700px;
+}  
+.menu a{
+    text-decoration: none;
+    padding-left: 20px;
+    color: inherit;
+}
+.menu li{
+    margin-right: 20px;
+    cursor: pointer;
+    font-size: 13px;
+}
+.menu li:hover{
+    color: var(--orange);
+ }   
+.container{
+  text-align: center;
+  padding: 20px;
+  gap: 20px;
+  width:100%;
+  display: flex;
+  justify-content: center;
+}
+.formulaire{
+    background: chocolate;
+    padding: 100px;
+    width: 400px;
+    box-shadow: 0 10px 25px;
+}
+.input-group{
+    padding: 30px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s;
+    font-size: 16px;
+    border-radius: 20px;
+    background: darkgoldenrod;
+}
+.imge{
+box-shadow: none;
+}
+@media (max-width:765px)  {
+   li{
+    padding: 2px;
+   }
+   ul{
+    font-size:2px;   
+   }
+  .galerie img{
+    height: 80px;
+    padding: 25px;
+  }
+  .logo{
+    padding-left:140px;
+  }
+  .menu{
+    list-style-type: none;
+    align-items: center;
+    padding-left: 70px;
+  }
+  .menu a{
+    text-decoration: none;
+    padding-left: 20px;
+    color: inherit;
+    padding:0px;
+ } 
+ .menu li{
+    font-size:1px; 
+ }
+  header{
+      display:flex;
+  }
+  p{
+    padding: 20px;
+    gap: 10px;
+    font-size: 15px;
+  }
+  .formulaire{
+    background: chocolate;
+    padding: 15px;
+    width: 350px;
+    box-shadow: 0 10px 25px;
+  }
+}
